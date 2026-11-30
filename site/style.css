@@ -200,7 +200,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 72px; }
 .btn.small { min-height: 40px; padding: 0 16px; font-size: 15px; margin-left: 6px; }
 
 /* Overview tiles */
-.tiles { list-style: none; margin: 0 0 48px; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.tiles { list-style: none; margin: 0 0 48px; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
 .tiles a {
   display: flex; flex-direction: column; height: 100%;
   border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
@@ -242,6 +242,8 @@ details .shot { margin-top: 18px; }
 }
 .media.phone { max-width: 270px; justify-self: center; }
 .media.phone video { border-radius: 22px; }
+.media img.anim { display: block; width: 100%; height: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; }
+.tiles picture { display: contents; }
 .media figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
 .clip-btn {
   position: absolute; right: 10px; top: 10px;
