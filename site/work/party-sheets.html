@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Party Sheets case study | Guy Aviv</title>
+<meta name="description" content="Party Sheets: a Dungeons and Dragons character sheet app for the phone. It does the rules math, rolls 3D dice and gives the DM a live view of the party.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://guyaviv.pages.dev/work/party-sheets">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://guyaviv.pages.dev/work/party-sheets">
+<meta property="og:title" content="Party Sheets case study | Guy Aviv">
+<meta property="og:description" content="A D&amp;D character sheet app for the phone, built in one week for my own game group.">
+<meta property="og:image" content="https://guyaviv.pages.dev/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="/style.css">
+<script defer src="/site.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "af52354739e8443c9c1f51a5ee0d1eed"}'></script>
+</head>
+<body>
+<a class="skip" href="#story">Skip to the case study</a>
+
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="/">Guy Aviv</a>
+    <nav aria-label="Sections">
+      <a href="/#work">All work</a>
+      <a class="btn small primary" href="/Guy-Aviv-CV.pdf" download>CV</a>
+    </nav>
+  </div>
+</header>
+
+<main id="story" class="wrap cs">
+  <p class="label">Case study <span class="tag own">Own product</span></p>
+  <h1>Party Sheets</h1>
+  <p class="lead">A Dungeons and Dragons character sheet for the phone, built for my own game group. It does the rules math, rolls 3D dice and gives the Dungeon Master a live view of the whole party, so new players get to the fun part faster.</p>
+  <ul class="stats">
+    <li><b>1</b> week, 68 commits</li>
+    <li><b>12</b> classes and 125 subclasses</li>
+    <li><b>339</b> spells</li>
+  </ul>
+  <p class="actions"><a class="btn primary" href="https://guyyyy15-web.github.io/party-sheets/" rel="noopener">Open the app</a></p>
+
+  <figure class="shot phones cs-shots">
+    <img src="/img/work/party-build.webp" width="360" height="628" loading="lazy" decoding="async" alt="Character wizard, step 1 of 8: name your hero and pick a cartoon face, a photo or an emoji.">
+    <img src="/img/work/party-fight.webp" width="360" height="628" loading="lazy" decoding="async" alt="Initiative tracker for round 1: three heroes with hit points, conditions and a Bless spell, then three city guards.">
+    <img src="/img/work/party-dm.webp" width="360" height="628" loading="lazy" decoding="async" alt="The DM screen: each player's live sheet with hit points, armor class, ability scores and conditions.">
+    <figcaption>The character wizard, the initiative tracker, and the DM's live view of the party.</figcaption>
+  </figure>
+
+  <section class="cs-part" aria-labelledby="h-problem">
+    <h2 id="h-problem">The problem</h2>
+    <p>Our group played with paper sheets, a calculator and an eraser, and every session someone asked "wait, what's my AC?" D&amp;D is a great game with a lot of rules, and new players get stuck in three places: building a character takes dozens of choices and calculations before the first roll, combat means tracking turns, attacks, hit points and spells by hand, and the game keeps stopping for arithmetic.</p>
+  </section>
+
+  <section class="cs-part" aria-labelledby="h-calls">
+    <h2 id="h-calls">Product calls I made</h2>
+    <ul>
+      <li><strong>The spec comes first.</strong> Every stage started from a written spec: what the player sees, and what the DM can and cannot change. AI multiplies the quality of the planning, for better or worse.</li>
+      <li><strong>Show the math.</strong> Every roll shows where each number comes from, so new players learn the rules while they play instead of trusting a black box.</li>
+      <li><strong>One screen for the DM.</strong> The DM sees every player's sheet live, runs the initiative order and can hand out items, without asking around the table.</li>
+      <li><strong>Real users, fast.</strong> Friends from the table gave feedback after game nights, and every version was built on it.</li>
+    </ul>
+  </section>
+
+  <section class="cs-part" aria-labelledby="h-quality">
+    <h2 id="h-quality">Quality</h2>
+    <p>Automated tests cover the rules engine. A browser test runs three characters through the app on an iPhone-sized screen, and every screen gets an accessibility check.</p>
+  </section>
+
+  <section class="cs-part" aria-labelledby="h-role">
+    <h2 id="h-role">My role</h2>
+    <p>Product, spec, design and code, built with Claude Code from my own specs.</p>
+  </section>
+
+  <p class="cs-next"><a href="/work/hechatzer">Next: HeChatzer ›</a></p>
+</main>
+
+<footer id="contact" class="wrap">
+  <h2 class="label">Contact</h2>
+  <ul class="contact">
+    <li><a href="#contact" data-mail="Party Sheets">Email</a></li>
+    <li><a href="https://www.linkedin.com/in/guy-aviv-project-manager/" rel="noopener">LinkedIn</a></li>
+    <li><a href="/Guy-Aviv-CV.pdf" download>Download CV</a></li>
+  </ul>
+</footer>
+</body>
+</html>
